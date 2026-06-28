@@ -1,0 +1,6 @@
+name: ChunkAnchor
+main: cz.bob.chunkanchor.ChunkAnchor
+version: 1.0.0
+api-version: '1.21'
+author: Bob
+description: Craftovatelny chunk loader s nastavitelnou oblasti (1-3-5), kotvou (stred/roh) a modrym borderem.
